@@ -7,7 +7,7 @@
 
 Hey! Welcome to my little corner for learning **Spring AI**.
 
-I recently started exploring how AI fits into the Spring ecosystem—how Java applications talk to language models, how prompts turn into useful responses, and what becomes possible when you pair familiar Spring patterns with local AI. No rush, no grand master plan yet—just hands-on experiments, small prototypes, and notes from building things step by step.
+I recently started exploring how AI fits into the Spring ecosystem, how Java applications talk to language models, how prompts turn into useful responses, and what becomes possible when you pair familiar Spring patterns with local AI. No rush, no grand master plan yet,just hands-on experiments, small prototypes, and notes from building things step by step.
 
 ---
 
@@ -23,7 +23,7 @@ I recently started exploring how AI fits into the Spring ecosystem—how Java ap
 
 ## Progress Log
 
-### `Day 01` · December 15, 2026 — *The Beginning*
+### `Day 01` · December 15, 2026 - *The Beginning*
 - Wired up **Spring AI** with **Ollama**.
 - Took `ChatClient` out for a spin.
 - Tested both **synchronous** and **streaming** responses.

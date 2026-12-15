@@ -1,5 +1,5 @@
 <h1>
-  Spring AI Lab &nbsp;
+  Spring AI  &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="32" height="32" align="absmiddle" alt="Spring" />
 </h1>
 
